@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "extra_csvs": [],
+  "test_packages": [
+    "abseil", "apt", "argon2", "atf", "cares", "catch2", "colorama",
+    "cpio", "debianutils", "docutils", "dosfstools", "findutils", "freertos",
+    "freetype", "fribidi", "git", "gmp", "hammerjs", "harfbuzz", "jquery",
+    "jqueryui", "libidn2", "libjpegturbo", "libpsl", "lighttpd", "mbedtls",
+    "mpfr", "nftables", "nghttp2", "normalizecss", "openvpn", "ossl",
+    "pinentry", "protobuf", "pugixml", "pyserial", "readline", "riot",
+    "shadow", "sqlite", "unifdef", "uthash", "vorbis", "which",
+    "wpasupplicant", "yup", "zephyr"
+  ]
+}
