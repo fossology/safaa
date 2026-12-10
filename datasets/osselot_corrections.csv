@@ -1,0 +1,9 @@
+line,action,old_label,new_label,reason,copyright
+28982,relabel,1,0,FreeType notice in a Windows resource file,"Copyright"", L""\x00A9 2000-2023 The FreeType Project www.freetype.org. All rights reserved."" VALUE ""InternalName"", ""freetype"" VALUE ""OriginalFilename"", FT_FILENAME END END"
+28089,relabel,1,0,names the owner,copyrighted by Red Hat Inc.
+15861,relabel,1,0,Tcl/Tk licence opens with its copyright notice,"copyrighted by the Regents of the University of California, Sun Microsystems, Inc., Scriptics Corporation, ActiveState Corporation and other parties. The following terms apply to all files associated with the software unless explicitly disclaimed in individual files."
+19360,relabel,1,0,Tcl/Tk licence opens with its copyright notice,"copyrighted by the Regents of the University of California, Sun Microsystems, Inc., and other parties. The following terms apply to all files associated with the software unless explicitly disclaimed in individual files."
+35693,relabel,1,0,translators' copyrights in a .po header,"© Hưng <vuhung16plus@gmail.com>, 2011-2012. Nguyễn Thái Ngọc Duy <pclouds@gmail.com>, 2012. Trần Ngọc Quân <vnwildman@gmail.com>, 2012-2014, 2015, 2016, 2017, 2018."
+13911,relabel,0,1,code,copyright_notices: copyrights.extend([notice.original])
+41919,relabel,0,1,prose,copyrightable information.
+43977,exclude,1,,prose asserting FSF ownership; context decides,"copyright by the Free Software Foundation but is freely distributable. The same holds for its supporting scripts (config.guess, config.sub,"
